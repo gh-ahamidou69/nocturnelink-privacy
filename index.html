@@ -4,34 +4,423 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Politique de confidentialité - NocturneLink</title>
+
+    <meta name="theme-color" content="#090d1c">
+    <meta name="description" content="Politique de confidentialité de NocturneLink : informations sur la collecte, l'utilisation et la protection des données personnelles.">
+
+    <title>Politique de confidentialité | NocturneLink</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #090d1c;
+            --surface: #11182b;
+            --surface-light: #17213a;
+            --text: #e8edf8;
+            --muted: #9ba8c2;
+            --accent: #9b8cff;
+            --accent-light: #c1b8ff;
+            --cyan: #66d9d0;
+            --border: rgba(165, 177, 220, 0.13);
+            --radius: 18px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 30px;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background:
+                radial-gradient(ellipse at 50% 0%, rgba(108, 91, 190, 0.19), transparent 55%),
+                var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        a {
+            color: var(--accent-light);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--cyan);
+        }
+
+        .container {
+            width: min(100% - 40px, 920px);
+            margin: 0 auto;
+        }
+
+        header {
+            padding: 55px 0 42px;
+            text-align: center;
+        }
+
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 32px;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            font-size: 19px;
+            letter-spacing: -0.5px;
+        }
+
+        .brand-icon {
+            width: 39px;
+            height: 39px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #8272ef, #4a9cbb);
+            color: white;
+            font-size: 21px;
+        }
+
+        .eyebrow {
+            color: var(--cyan);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        h1 {
+            font-size: clamp(30px, 6vw, 46px);
+            line-height: 1.2;
+            letter-spacing: -1.7px;
+            font-weight: 800;
+            margin-bottom: 17px;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #b9aaff, #70d8d1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .header-description {
+            max-width: 570px;
+            margin: 0 auto;
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .updated {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 24px;
+            padding: 8px 15px;
+            border: 1px solid var(--border);
+            background: rgba(255,255,255,0.035);
+            border-radius: 50px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .layout {
+            display: grid;
+            grid-template-columns: 220px minmax(0, 1fr);
+            gap: 28px;
+            align-items: start;
+            padding-bottom: 70px;
+        }
+
+        .navigation {
+            position: sticky;
+            top: 24px;
+            padding: 21px 16px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+        }
+
+        .navigation h3 {
+            font-size: 12px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin: 0 0 14px 8px;
+        }
+
+        .navigation a {
+            display: block;
+            padding: 8px 10px;
+            margin: 2px 0;
+            border-radius: 8px;
+            color: var(--muted);
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .navigation a:hover {
+            color: white;
+            background: var(--surface-light);
+        }
+
+        main {
+            min-width: 0;
+        }
+
+        .intro-card {
+            background: linear-gradient(135deg, rgba(142, 123, 245, 0.12), rgba(75, 190, 181, 0.06));
+            border: 1px solid rgba(155, 140, 255, 0.22);
+            border-radius: var(--radius);
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+
+        .intro-card p {
+            color: #c3cce0;
+            font-size: 14px;
+        }
+
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 27px 29px;
+            margin-bottom: 16px;
+            scroll-margin-top: 20px;
+        }
+
+        section h2 {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #f0edff;
+            font-size: 17px;
+            font-weight: 700;
+            margin-bottom: 17px;
+            letter-spacing: -0.3px;
+        }
+
+        .section-number {
+            display: grid;
+            place-items: center;
+            flex-shrink: 0;
+            width: 31px;
+            height: 31px;
+            border-radius: 9px;
+            background: rgba(155, 140, 255, 0.13);
+            color: var(--accent-light);
+            font-size: 12px;
+        }
+
+        section h3 {
+            color: var(--cyan);
+            font-size: 14px;
+            margin: 19px 0 8px;
+        }
+
+        p {
+            color: #b6c1d6;
+            font-size: 13.5px;
+            margin-bottom: 13px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 12px 0 17px;
+        }
+
+        li {
+            color: #b6c1d6;
+            font-size: 13.5px;
+            padding-left: 4px;
+            margin-bottom: 7px;
+        }
+
+        li::marker {
+            color: var(--accent);
+        }
+
+        strong {
+            color: #e8eaff;
+            font-weight: 600;
+        }
+
+        .contact-card {
+            background: linear-gradient(135deg, #1a2040, #142d3a);
+            border: 1px solid rgba(102, 217, 208, 0.2);
+        }
+
+        .contact-link {
+            display: inline-block;
+            margin: 4px 0;
+            padding: 9px 13px;
+            border-radius: 8px;
+            background: rgba(102, 217, 208, 0.08);
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 30px 20px 40px;
+            text-align: center;
+            color: #71809d;
+            font-size: 12px;
+        }
+
+        footer strong {
+            color: var(--accent-light);
+        }
+
+        @media (max-width: 720px) {
+            .container {
+                width: min(100% - 28px, 600px);
+            }
+
+            header {
+                padding: 38px 0 30px;
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .navigation {
+                position: static;
+            }
+
+            .navigation div {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2px;
+            }
+
+            section {
+                padding: 22px 19px;
+            }
+
+            .intro-card {
+                padding: 20px;
+            }
+
+            section h2 {
+                font-size: 15px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
+<header class="container">
+    <div class="brand">
+        <span class="brand-icon">☾</span>
+        <span>NocturneLink</span>
+    </div>
+
+    <p class="eyebrow">Transparence & confidentialité</p>
+
+    <h1>Votre sommeil,<br><span class="gradient-text">votre confidentialité.</span></h1>
+
+    <p class="header-description">
+        Découvrez comment NocturneLink collecte, utilise et protège
+        les informations nécessaires à ses fonctionnalités.
+    </p>
+
+    <div class="updated">
+        <span>●</span>
+        Dernière mise à jour : 9 novembre 2026
+    </div>
+</header>
+
+<div class="container layout">
+
+    <aside class="navigation">
+        <h3>Sommaire</h3>
+        <div>
+            <a href="#responsable">01. Responsable</a>
+            <a href="#donnees">02. Données collectées</a>
+            <a href="#utilisation">03. Utilisation</a>
+            <a href="#gemini">04. Google Gemini</a>
+            <a href="#stockage">05. Conservation</a>
+            <a href="#tiers">06. Services tiers</a>
+            <a href="#autorisations">07. Autorisations</a>
+            <a href="#securite">08. Sécurité</a>
+            <a href="#droits">09. Vos droits</a>
+            <a href="#mineurs">10. Mineurs</a>
+            <a href="#modifications">11. Modifications</a>
+            <a href="#contact">12. Contact</a>
+        </div>
+    </aside>
+
     <main>
-        <h1>Politique de confidentialité de NocturneLink</h1>
 
-        <p><strong>Dernière mise à jour : 9 novembre 2026</strong></p>
+        <div class="intro-card">
+            <p>
+                La confidentialité de vos informations est importante.
+                Cette politique explique les pratiques de NocturneLink
+                concernant les données personnelles et les services
+                utilisés pour générer vos recommandations de sommeil.
+            </p>
+        </div>
 
-        <section>
-            <h2>1. Responsable de l'application</h2>
+        <section id="responsable">
+            <h2><span class="section-number">01</span> Responsable de l'application</h2>
 
             <p>L'application NocturneLink est éditée par :</p>
 
             <ul>
-                <li><strong>Responsable / éditeur :</strong> [À compléter : nom et prénom ou raison sociale]</li>
-                <li><strong>Adresse e-mail de contact :</strong> [À compléter : adresse e-mail de contact]</li>
+                <li><strong>Responsable / éditeur :</strong> Adan HAMIDOU, FORESTBYTE</li>
+                <li><strong>Adresse e-mail de contact :</strong> forestbyte55@gmail.com</li>
             </ul>
 
-            <p>Pour toute question concernant la confidentialité ou les données personnelles, vous pouvez contacter l'éditeur à cette adresse.</p>
+            <p>
+                Pour toute question concernant la confidentialité ou
+                les données personnelles, vous pouvez contacter l'éditeur
+                à cette adresse.
+            </p>
         </section>
 
-        <section>
-            <h2>2. Données collectées</h2>
+        <section id="donnees">
+            <h2><span class="section-number">02</span> Données collectées</h2>
 
-            <p>NocturneLink propose un questionnaire destiné à personnaliser les recommandations liées au sommeil.</p>
+            <p>
+                NocturneLink propose un questionnaire destiné à personnaliser
+                les recommandations liées au sommeil.
+            </p>
 
-            <p>Dans le cadre de ce questionnaire, les informations suivantes peuvent être saisies :</p>
+            <p>Les informations suivantes peuvent être saisies :</p>
 
             <ul>
                 <li>Genre (homme, femme, autre ou non spécifié).</li>
@@ -46,13 +435,16 @@
                 <li>Sensation au réveil.</li>
             </ul>
 
-            <p>Ces informations sont utilisées pour établir un profil et générer un programme personnalisé.</p>
+            <p>
+                Ces informations sont utilisées pour établir un profil
+                et générer un programme personnalisé.
+            </p>
         </section>
 
-        <section>
-            <h2>3. Utilisation des données</h2>
+        <section id="utilisation">
+            <h2><span class="section-number">03</span> Utilisation des données</h2>
 
-            <p>Les informations renseignées dans le questionnaire servent à :</p>
+            <p>Les informations renseignées servent à :</p>
 
             <ul>
                 <li>Analyser les habitudes de sommeil déclarées.</li>
@@ -61,21 +453,25 @@
                 <li>Améliorer la pertinence du programme de sommeil proposé.</li>
             </ul>
 
-            <p>NocturneLink ne doit pas être considéré comme un dispositif médical et ne fournit pas de diagnostic médical.</p>
+            <p>
+                NocturneLink ne doit pas être considéré comme un dispositif
+                médical et ne fournit pas de diagnostic médical.
+            </p>
         </section>
 
-        <section>
-            <h2>4. Utilisation de Google Gemini</h2>
+        <section id="gemini">
+            <h2><span class="section-number">04</span> Utilisation de Google Gemini</h2>
 
-            <p>Pour générer les recommandations personnalisées, NocturneLink utilise l'API Google Gemini.</p>
+            <p>
+                Pour générer les recommandations personnalisées,
+                NocturneLink utilise l'API Google Gemini.
+            </p>
 
-            <p>Les informations suivantes sont transmises au service Gemini dans le cadre de cette génération :</p>
+            <p>Les informations suivantes sont transmises à Gemini :</p>
 
             <ul>
-                <li>Genre.</li>
-                <li>Âge.</li>
-                <li>Durée de sommeil.</li>
-                <li>Qualité du sommeil.</li>
+                <li>Genre et âge.</li>
+                <li>Durée et qualité du sommeil.</li>
                 <li>Niveau de stress.</li>
                 <li>Temps d'écran.</li>
                 <li>Consommation de caféine.</li>
@@ -84,101 +480,195 @@
                 <li>Sensation au réveil.</li>
             </ul>
 
-            <p>Ces informations sont intégrées à une requête envoyée à Google afin de produire un programme personnalisé.</p>
-
-            <p>Le traitement de ces informations par Google est également soumis aux conditions et règles de confidentialité applicables au service Gemini utilisé.</p>
+            <p>
+                Ces informations sont intégrées à une requête envoyée
+                à Google afin de produire un programme personnalisé.
+            </p>
 
             <p>
-                Pour en savoir plus :
-                <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">
-                    https://ai.google.dev/gemini-api/terms
+                Le traitement de ces informations par Google est également
+                soumis aux conditions et règles de confidentialité
+                applicables au service Gemini utilisé.
+            </p>
+
+            <p>
+                Documentation :
+                <a href="https://ai.google.dev/gemini-api/terms"
+                   target="_blank" rel="noopener noreferrer">
+                    Conditions de l'API Google Gemini
                 </a>
             </p>
         </section>
 
-        <section>
-            <h2>5. Stockage et conservation des données</h2>
+        <section id="stockage">
+            <h2><span class="section-number">05</span> Stockage et conservation des données</h2>
 
-            <p>Dans la version du code examinée, les réponses au questionnaire et les résultats générés sont conservés dans la mémoire de l'application pendant son utilisation.</p>
+            <p>
+                Dans la version du code examinée, les réponses au questionnaire
+                et les résultats générés sont conservés dans la mémoire
+                de l'application pendant son utilisation.
+            </p>
 
-            <p>Les éléments de code examinés ne montrent pas de mécanisme de création de compte utilisateur, de base de données personnelle ou de sauvegarde persistante des réponses au questionnaire.</p>
+            <p>
+                Les éléments de code examinés ne montrent pas de mécanisme
+                de création de compte utilisateur, de base de données
+                personnelle ou de sauvegarde persistante des réponses
+                au questionnaire.
+            </p>
 
-            <p>Cela ne permet toutefois pas de garantir l'absence de conservation technique par les services tiers utilisés, notamment Google Gemini. Les modalités de traitement et de conservation par ces services dépendent de leurs propres règles.</p>
+            <p>
+                Cela ne permet toutefois pas de garantir l'absence de
+                conservation technique par les services tiers utilisés,
+                notamment Google Gemini. Les modalités de traitement et
+                de conservation par ces services dépendent de leurs
+                propres règles.
+            </p>
         </section>
 
-        <section>
-            <h2>6. Services tiers</h2>
+        <section id="tiers">
+            <h2><span class="section-number">06</span> Services tiers</h2>
 
-            <p>NocturneLink utilise les services suivants :</p>
+            <p>NocturneLink utilise notamment les services suivants :</p>
 
             <h3>Google Gemini</h3>
 
             <ul>
-                <li>Utilisé pour générer les programmes de sommeil personnalisés.</li>
-                <li>Reçoit les informations nécessaires à la génération des recommandations.</li>
+                <li>Génération des programmes de sommeil personnalisés.</li>
+                <li>Réception des informations nécessaires aux recommandations.</li>
             </ul>
 
             <h3>Google Fonts</h3>
 
             <ul>
-                <li>Utilisé pour charger les polices de caractères de l'application.</li>
-                <li>Le chargement de ces ressources peut entraîner la transmission de données techniques, telles que l'adresse IP, à Google.</li>
+                <li>Chargement des polices de caractères de l'application.</li>
+                <li>
+                    Ce chargement peut entraîner la transmission de données
+                    techniques, telles que l'adresse IP, à Google.
+                </li>
             </ul>
 
-            <p>Aucun outil d'analyse publicitaire ou de suivi statistique n'a été identifié dans les extraits de code examinés. Cette observation ne constitue pas une garantie concernant l'intégralité de l'application ou les éventuelles évolutions futures.</p>
+            <p>
+                Aucun outil d'analyse publicitaire ou de suivi statistique
+                n'a été identifié dans les extraits de code examinés.
+                Cette observation ne constitue pas une garantie concernant
+                l'intégralité de l'application ou ses évolutions futures.
+            </p>
         </section>
 
-        <section>
-            <h2>7. Autorisations de l'application</h2>
+        <section id="autorisations">
+            <h2><span class="section-number">07</span> Autorisations de l'application</h2>
 
-            <p>La version Android examinée déclare notamment l'autorisation d'accès à Internet, nécessaire au fonctionnement des services en ligne.</p>
+            <p>
+                La version Android examinée déclare notamment l'autorisation
+                d'accès à Internet, nécessaire au fonctionnement des
+                services en ligne.
+            </p>
 
-            <p>Aucune autorisation explicite d'accès aux capteurs de santé n'a été identifiée dans le manifeste Android examiné.</p>
+            <p>
+                Aucune autorisation explicite d'accès aux capteurs de santé
+                n'a été identifiée dans le manifeste Android examiné.
+            </p>
         </section>
 
-        <section>
-            <h2>8. Sécurité</h2>
+        <section id="securite">
+            <h2><span class="section-number">08</span> Sécurité</h2>
 
-            <p>L'éditeur met en œuvre des mesures raisonnables pour protéger les informations traitées par l'application.</p>
+            <p>
+                L'éditeur met en œuvre des mesures raisonnables pour protéger
+                les informations traitées par l'application.
+            </p>
 
-            <p>Les échanges avec les services tiers dépendent également des mesures de sécurité mises en œuvre par ces fournisseurs.</p>
+            <p>
+                Les échanges avec les services tiers dépendent également
+                des mesures de sécurité mises en œuvre par ces fournisseurs.
+            </p>
         </section>
 
-        <section>
-            <h2>9. Droits des utilisateurs</h2>
+        <section id="droits">
+            <h2><span class="section-number">09</span> Droits des utilisateurs</h2>
 
-            <p>Conformément à la réglementation applicable en matière de protection des données personnelles, notamment le RGPD lorsque celui-ci s'applique, les utilisateurs peuvent disposer de droits d'accès, de rectification, d'effacement, de limitation et d'opposition au traitement de leurs données.</p>
+            <p>
+                Conformément à la réglementation applicable en matière de
+                protection des données personnelles, notamment le RGPD
+                lorsque celui-ci s'applique, les utilisateurs peuvent
+                disposer de droits d'accès, de rectification, d'effacement,
+                de limitation et d'opposition au traitement de leurs données.
+            </p>
 
-            <p>Pour exercer ces droits ou poser une question concernant le traitement de leurs informations, les utilisateurs peuvent contacter l'éditeur à l'adresse indiquée dans la section 1.</p>
+            <p>
+                Pour exercer ces droits ou poser une question concernant
+                le traitement de leurs informations, les utilisateurs
+                peuvent contacter l'éditeur à l'adresse indiquée dans
+                la section Contact.
+            </p>
 
-            <p>Les demandes concernant les données éventuellement conservées par un service tiers peuvent également nécessiter une démarche auprès de ce fournisseur.</p>
+            <p>
+                Les demandes concernant les données éventuellement conservées
+                par un service tiers peuvent également nécessiter une
+                démarche auprès de ce fournisseur.
+            </p>
         </section>
 
-        <section>
-            <h2>10. Données concernant les mineurs</h2>
+        <section id="mineurs">
+            <h2><span class="section-number">10</span> Données concernant les mineurs</h2>
 
-            <p>NocturneLink ne doit pas être utilisé sans tenir compte des règles applicables aux mineurs et aux services numériques. Le questionnaire comporte un champ d'âge dont la plage de saisie va de 15 à 90 ans.</p>
+            <p>
+                NocturneLink ne doit pas être utilisé sans tenir compte
+                des règles applicables aux mineurs et aux services numériques.
+                Le questionnaire comporte un champ d'âge dont la plage
+                de saisie va de 15 à 90 ans.
+            </p>
         </section>
 
-        <section>
-            <h2>11. Modifications de la politique</h2>
+        <section id="modifications">
+            <h2><span class="section-number">11</span> Modifications de la politique</h2>
 
-            <p>Cette politique de confidentialité peut être mise à jour afin de refléter les évolutions de l'application, de ses fonctionnalités ou des services tiers utilisés.</p>
+            <p>
+                Cette politique de confidentialité peut être mise à jour
+                afin de refléter les évolutions de l'application,
+                de ses fonctionnalités ou des services tiers utilisés.
+            </p>
 
-            <p>La version actualisée sera publiée à la même adresse que la présente politique.</p>
+            <p>
+                La version actualisée sera publiée à la même adresse
+                que la présente politique.
+            </p>
         </section>
 
-        <section>
-            <h2>12. Contact</h2>
+        <section id="contact" class="contact-card">
+            <h2><span class="section-number">12</span> Contact</h2>
 
-            <p>Pour toute question relative à cette politique ou aux données personnelles :</p>
+            <p>
+                Pour toute question relative à cette politique ou
+                aux données personnelles, vous pouvez contacter :
+            </p>
 
-            <p><strong>Éditeur :</strong> [Nom du responsable ou de l'entreprise]</p>
+            <p><strong>Éditeur :</strong> Adan HAMIDOU – FORESTBYTE</p>
 
-            <p><strong>E-mail :</strong> [Adresse e-mail de contact]</p>
+            <p>
+                <strong>Adresse e-mail professionnelle :</strong><br>
+                <a class="contact-link"
+                   href="mailto:forestbyte55@gmail.com">
+                    forestbyte55@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Adresse e-mail personnelle :</strong><br>
+                <a class="contact-link"
+                   href="mailto:adanhamidou65@gmail.com">
+                    adanhamidou65@gmail.com
+                </a>
+            </p>
         </section>
 
     </main>
+</div>
+
+<footer>
+    <p><strong>NocturneLink</strong> · FORESTBYTE</p>
+    <p>© 2026 · Politique de confidentialité</p>
+</footer>
 
 </body>
 </html>
